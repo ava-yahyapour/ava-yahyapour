@@ -14,23 +14,6 @@ My work sits at the intersection of:
 - NLP and LLM research, and research engineering
 - Production AI systems and the backend infrastructure behind them
 
-## Featured projects
-
-### [CLPsych 2026 Shared Task](https://github.com/ava-yahyapour/clpsych26-cuny)
-CUNY's submission to the ACL 2026 CLPsych shared task: a pipeline for classification and summarization of mental-health changes using LLMs and classical ML.
-
-### [Depression Detection (DAIC-WOZ)](https://github.com/ava-yahyapour/Depression_Detection_DAIC_WOZ)
-A machine-learning pipeline for depression detection on the DAIC-WOZ clinical-interview dataset.
-
-### [Urban Sound Classification](https://github.com/ava-yahyapour/urban-sound-classification)
-A CNN that classifies urban environmental sounds from Mel spectrograms.
-
-### [availability-engine](https://github.com/ava-yahyapour/availability-engine)
-A multi-day meeting-availability engine in Java, backed by an augmented interval tree (O(log n + k) overlap queries). Ships a linear-scan baseline, a reproducible benchmark, and a randomized differential test suite.
-
-### [RunPool](https://github.com/ava-yahyapour/RunPool)
-A bounded-concurrency async task runner for Node.js — array or streaming input, order-preserving results, abort, retry, and progress. Zero dependencies, fully typed, with a benchmark against the common `Promise.race` approach.
-
 ## Tech
 
 Python · Java · JavaScript / Node.js · SQL · PyTorch · TensorFlow · scikit-learn · Docker · Git · MLflow
